@@ -15,4 +15,4 @@ I build robots for healthcare. Currently **project lead of BIRA**, a medical ass
 - **[motion-planner](https://github.com/mtt-ben/motion-planner)**: motion planning in Rust
 - **[formation-heka](https://github.com/mtt-ben/formation-heka)**: Dockerized ROS 2 onboarding environment for new team members
 
-📫 [LinkedIn](https://linkedin.com/in/matthias-benoist) · benoistmatthias@gmail.com
+📫 [LinkedIn](https://linkedin.com/in/matthias-benoist-021789293) · benoistmatthias@gmail.com
